@@ -1,0 +1,109 @@
+body {
+  scroll-behavior: smooth;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* HERO SECTION */
+.hero-section {
+  background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+              url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  height: 100vh;
+}
+
+/* HIGHLIGHT COLOR */
+.highlight {
+  color: gold; 
+}
+
+/* SECTION TITLES */
+.section-title {
+  color: black; 
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: dodgerblue; 
+  display: block;
+  margin: 10px auto 0;
+}
+
+/* SKILLS SECTION */
+.skill-section {
+  background: linear-gradient(to right, mediumseagreen, yellowgreen); 
+}
+
+.skill-box {
+  background: white; 
+  color: dimgray; 
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.skill-box:hover {
+  transform: scale(1.1);
+  background: gold; 
+}
+
+/* PROJECTS SECTION */
+.project-section {
+  background: linear-gradient(to right, midnightblue, steelblue); 
+}
+
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+}
+
+
+.timeline-item {
+  margin-bottom: 20px;
+}
+
+.timeline-item h5 {
+  color: dodgerblue; 
+  font-weight: 700;
+}
+
+
+footer {
+  background: midnightblue; 
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-section {
+    padding-top: 100px;
+  }
+}
+
+
+.social-links a {
+  color: white; 
+  margin: 0 10px;
+  font-size: 1.7rem;
+  transition: 0.3s ease;
+}
+
+.social-links a:hover {
+  color: gold; 
+  transform: scale(1.2);
+  text-shadow: 0 0 10px gold;
+}
